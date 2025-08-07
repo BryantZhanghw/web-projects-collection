@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Cat House</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+    <nav>
+        <a href="index.html" class="logo"><img src="images/cat3.jpg" alt="Animal Logo"></a>
+        <span class="site-title">Cat House</span>
+        <ul id="nav-menu">
+            <li class="dropdown">
+                <a href="about.html">Menu ▼</a>
+                <ul class="dropdown-content">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="register.html">Register</a></li>
+                </ul>
+            </li>
+            <li class="dropdown">
+                <a href="about.html">Cat Websites ▼</a>
+                <ul class="dropdown-content">
+                    <li><a href="https://www.catster.com/" target="_blank">Catster</a></li>
+                    <li><a href="https://www.thecatsite.com/" target="_blank">The Cat Site</a></li>
+                    <li><a href="https://moderncat.com/" target="_blank">Modern Cat</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section>
+        <h1>Register for Cat Updates</h1>
+        <p><span class="required">*</span> Required fields</p>
+
+        <form action="/submit" method="POST">
+            <label for="name">Name: <span class="required">*</span></label>
+            <input type="text" id="name" name="name" required aria-required="true">
+
+            <label for="email">Email: <span class="required">*</span></label>
+            <input type="email" id="email" name="email" required aria-required="true">
+
+            <label>What kind of cat do you like?</label>
+            <div class="checkbox-group">
+                <input type="checkbox" id="persian" name="cat-type" value="persian">
+                <label for="persian">Persian</label>
+
+                <input type="checkbox" id="siamese" name="cat-type" value="siamese">
+                <label for="siamese">Siamese</label>
+
+                <input type="checkbox" id="mainecoon" name="cat-type" value="mainecoon">
+                <label for="mainecoon">Maine Coon</label>
+            </div>
+
+            <label for="experience">Do you own a cat?</label>
+            <select id="experience" name="experience">
+                <option value="yes">Yes</option>
+                <option value="no">No</option>
+                <option value="considering">I'm considering</option>
+            </select>
+
+            <button type="submit">Register</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; Cat Website. All rights reserved.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8" />
+    <title>Home - Cats Power The Internet</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a href="#main" class="skip-link"></a>
+
+<header class="site-header">
+    <div class="header-top">
+        <a href="index.html" class="logo-link">
+            <img src="images/cat3.jpg" alt="cat" width="100" height="100" />
+        </a>
+        <h1 class="site-title">Cats Power the Internet</h1>
+        <button class="hamburger-btn" aria-label="menu" aria-controls="mobile-menu" aria-expanded="false">
+            &#9776;
+        </button>
+    </div>
+
+    <nav class="main-nav" aria-label="main">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cat.html">Famous Cats</a></li>
+            <li><a href="#">Cat Events</a></li>
+        </ul>
+    </nav>
+
+    <nav class="mobile-nav" id="mobile-menu" aria-label="director">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="cat.html">Famous Cats</a></li>
+            <li><a href="#">Cat Events</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="main">
+    <article class="cat-card card-left">
+        <img src="images/cat7.jpg" alt="cat" width="200" height="200" />
+        <div>
+            <h2>Kris</h2>
+            <p>This cat has a charming tiger-spotted pattern and eyes that sparkle as if he can see through everything. Lying quietly on the sofa, he is both laid back and alert, seemingly holding his own view of the world. Whether it's staring off into the distance or gazing thoughtfully at you with its head cocked, you can't help but want to get closer to it and feel its unique charm.</p>
+            <button class="subscribe-btn">Subscribe</button>
+        </div>
+    </article>
+    <article class="cat-card card-right">
+        <div>
+            <h2>Kristy</h2>
+            <p>Another cat looks radiant against the blue sky, with an adventurous look in his eyes, as if he is ready to embark on a journey into the unknown. His whiskers twitch slightly and his ears perk up alertly, showing his spirited nature. Looking up at the sky, you get the feeling that it is not just a pet, but a companion who is always looking forward to the new world.</p>
+            <button class="subscribe-btn">Subscribe</button>
+        </div>
+        <img src="images/cat6.jpg" alt="cat" width="200" height="200" />
+    </article>
+</main>
+<footer class="site-footer">
+    <nav aria-label="footer">
+        <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Work for Us</a></li>
+            <li><a href="#">Social Media</a></li>
+        </ul>
+    </nav>
+    <p>&copy; 2025 Cats Inc.</p>
+</footer>
+
+<dialog id="subscribe-dialog">
+    <form method="GET" action="/subscribe" class="subscribe-form" novalidate>
+        <h2>Subscribe</h2>
+        <p>SUB!!!</p>
+        <label for="email">Email (must!):</label>
+        <input type="text" id="email" name="email" />
+        <label for="confirm-email">Confirm Email (must!):</label>
+        <input type="text" id="confirm-email" name="confirmEmail" />
+        <div class="dialog-buttons">
+            <button type="submit" class="dialog-submit">Submit</button>
+            <button type="button" class="dialog-cancel">Cancel</button>
+        </div>
+    </form>
+</dialog>
+<script src="script.js"></script>
+</body>
+</html>

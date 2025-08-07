@@ -1,0 +1,70 @@
+.container {
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+.grid-3 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+@media (min-width: 40rem) {
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (min-width: 64rem) {
+    .grid-3 {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+.mb-4 { margin-bottom: 1rem; }
+.mt-4 { margin-top: 1rem; }
+.py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+.carousel {
+    position: relative;
+    width: 100%;
+    height: 12rem;
+    overflow: hidden;
+    border-radius: 0.5rem;
+}
+
+.carousel__image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+}
+.carousel__image--visible {
+    display: block;
+}
+.carousel__control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.3);
+    border: none;
+    color: #fff;
+    font-size: 2rem;
+    padding: 0.25rem 0.5rem;
+    cursor: pointer;
+    z-index: 1;
+}
+.carousel__control--prev {
+    left: 0.5rem;
+}
+.carousel__control--next {
+    right: 0.5rem;
+}
+
+.skip-link {
+    background: var(--color-primary, #008080);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 0.25rem;
+    z-index: 1000;
+}
+

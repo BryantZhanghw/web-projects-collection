@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: papayawhip;
+    color: #333;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: -9999px;
+}
+.skip-link:focus {
+    position: static;
+    margin: 0.5rem;
+}
+
+.site-header {
+    background-color: burlywood;
+    padding: 0.5rem;
+}
+
+.header-container {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-link img {
+    display: block;
+}
+
+.site-title {
+    font-size: 1.8rem;
+    text-align: center;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.hamburger-btn {
+    display: none;
+    font-size: 1.5rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.mobile-nav {
+    display: none;
+    background-color: #eee;
+}
+.mobile-nav ul {
+    list-style: none;
+    padding: 0.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+main {
+    padding: 1rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.panel {
+    background-color: #fff;
+    border: 2px solid #eee;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.panel-right {
+    flex-direction: row-reverse;
+}
+
+.panel-left {
+    flex-direction: row;
+}
+
+.panel-img img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+
+.cat-card {
+    background-color: #fff;
+    border: 1px solid #ccc;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+.cat-card.card-right {
+    flex-direction: row-reverse;
+}
+
+.site-footer {
+    background-color: burlywood;
+    padding: 0.5rem;
+    text-align: center;
+}
+.site-footer ul {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 0.5rem;
+}
+.site-footer p {
+    text-align: center;
+}
+
+dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.7);
+}
+#subscribe-dialog {
+    border: none;
+    padding: 1rem;
+    max-width: 400px;
+}
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+.subscribe-form label {
+    font-weight: bold;
+}
+.dialog-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+}
+@media (max-width: 44rem) {
+    .hamburger-btn {
+        display: block;
+    }
+    .main-nav {
+        display: none;
+    }
+    .mobile-nav.open {
+        display: block;
+    }
+    .panel, .cat-card {
+        flex-direction: column;
+        text-align: center;
+    }
+    .panel-img img, .cat-card img {
+        margin: 0 auto;
+    }
+    .site-footer ul {
+        flex-direction: column;
+        align-items: center;
+    }
+}
